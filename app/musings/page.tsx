@@ -6,12 +6,30 @@ export const metadata = {
 }
 
 import Image from 'next/image'
+import { ArrowIcon } from 'app/components/footer'
 
 export default function Page() {
   return (
     <section>
       <h1 className="font-semibold text-2xl mb-8 tracking-tighter">musings</h1>
       
+      <div className="mb-8">
+        <a
+          href="https://izumiando.substack.com/p/hello-this-is-me-trying"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group block"
+        >
+          <h2 className="mb-2 flex items-center gap-2 text-xl font-semibold tracking-tight transition-all group-hover:text-neutral-600 dark:group-hover:text-neutral-300">
+            hello, this is me trying.
+            <ArrowIcon />
+          </h2>
+          <h3 className="mb-4 text-lg">
+            2026, substack article
+          </h3>
+        </a>
+      </div>
+
       <div className="mb-8">
         <h2 className="mb-2 text-xl font-semibold tracking-tight">
           picklejuice picklejuice picklejuice

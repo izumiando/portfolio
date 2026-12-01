@@ -1,4 +1,4 @@
-function ArrowIcon() {
+export function ArrowIcon() {
   return (
     <svg
       width="12"
@@ -72,6 +72,17 @@ export default function Footer() {
           >
             <ArrowIcon />
             <p className="ml-2 h-7">x.com</p>
+          </a>
+        </li>
+        <li>
+          <a
+            className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
+            rel="noopener noreferrer"
+            target="_blank"
+            href="https://substack.com/@izumiando"
+          >
+            <ArrowIcon />
+            <p className="ml-2 h-7">substack</p>
           </a>
         </li>
       </ul>
